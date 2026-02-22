@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Items list using array</title>
+    <style>
+        body{
+            margin: 0px;
+            padding: 0px;
+            background-color: #FFEDF3;
+        }
+        .array-container{
+            height: fit-content;
+            width: 60%;
+            background-color: #56DFCF;
+            padding: 10px;
+            margin: 2.5% auto;
+            border-radius: 10px;
+        }
+        #main_heading{
+            text-align: center;
+            font-family: sans-serif;
+            color: #0ABAB5;
+            font-size: 40px;
+        }
+        .card{
+            background-color: #ADEED9;
+            border-radius: 10px;
+            width: max-100%;
+            height: fit-content;
+            margin:10px;
+            padding:2px;
+            font-size:25px;
+            text-align: center;
+            font-family: sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="main_heading">List of my favourite food items</h1>
+    <hr>
+    <div class="array-container" id="array-container">
+
+    </div>
+    <script>
+        const FoodItemsList=["Misal Pav","Pav Bhaji","Dal Tadka","Chhle Bhature","Paneer Masala","Pizza","Veg Burger","Shev Bhaji","Veg Maratha"];
+
+        for(let i=0;i<FoodItemsList.length;i++){
+        const arrayElement=document.getElementById('array-container');
+        arrayElement.innerHTML=arrayElement.innerHTML+`
+            <div class="card" id="card">
+            <h3>${FoodItemsList[i]}</h3>
+            </div>`
+        }
+    </script>
+</body>
+</html>
